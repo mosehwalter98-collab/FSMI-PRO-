@@ -1,0 +1,86 @@
+FSMI PRO — PUBLISH FOR FREE USING YOUR ANDROID PHONE
+=====================================================
+
+This guide publishes the current FSMI PRO demo web app using GitHub Pages.
+GitHub Pages provides free HTTPS hosting for static websites. It does not
+provide a live market-data backend or connect CME/Barchart/broker feeds.
+
+WHAT YOU NEED
+-------------
+- An email address.
+- A free GitHub account.
+- The FSMI_PRO_Android_App.zip file.
+- Chrome on your Android phone.
+
+PART A — CREATE A FREE GITHUB ACCOUNT
+-------------------------------------
+1. Open https://github.com in Chrome.
+2. Create an account or sign in.
+3. Verify your email if GitHub asks.
+
+PART B — CREATE THE WEBSITE REPOSITORY
+--------------------------------------
+1. Open https://github.com/new
+2. Repository name: fsmi-pro
+3. Choose Public (GitHub Pages on the free plan requires a public repository).
+4. Select "Add a README file".
+5. Tap "Create repository".
+
+PART C — UPLOAD THE WEBSITE FILES
+---------------------------------
+1. Open your new fsmi-pro repository.
+2. Tap "Add file" then "Upload files".
+3. On your phone, download and extract FSMI_PRO_Android_App.zip.
+4. Open the extracted FSMI_PRO_Android folder.
+5. Select and upload the FILES INSIDE that folder:
+   index.html, styles.css, app.js, manifest.webmanifest, sw.js, icon.svg,
+   and README.txt.
+   IMPORTANT: index.html must be in the repository root, not one folder deeper.
+6. Scroll down and tap "Commit changes".
+
+PART D — TURN ON GITHUB PAGES
+-----------------------------
+1. In the repository, open Settings.
+2. Open Pages (under "Code and automation").
+3. Under "Build and deployment", choose "Deploy from a branch".
+4. Select branch "main" and folder "/ (root)".
+5. Tap Save.
+6. Wait a few minutes. GitHub will show the published address:
+   https://YOUR-GITHUB-USERNAME.github.io/fsmi-pro/
+7. Open that address in Chrome on your Android phone.
+
+PART E — INSTALL ON ANDROID
+---------------------------
+1. Open the published FSMI PRO address in Chrome.
+2. Tap the three-dot menu.
+3. Choose "Install app" or "Add to Home screen".
+4. Confirm the installation.
+5. Open FSMI PRO from your home screen.
+
+IF THE APP DOES NOT UPDATE
+--------------------------
+- Wait 2–5 minutes after committing.
+- Refresh the page.
+- If an older cached version remains, close the app and reopen it.
+- You can clear the site's stored data in Chrome settings if necessary.
+
+IMPORTANT LIMITATIONS
+---------------------
+- This published version is a front-end demo. Prices, candles, currency strength
+  and signal labels are illustrative demo values.
+- GitHub Pages cannot run a private server-side API or securely store API keys.
+- Do not paste CME, broker, Barchart or other API secrets into app.js or any
+  browser-visible file.
+- CME website login is not automatically API access, and full-depth order-book
+  data may require separate entitlements.
+- Live feeds, genuine calculations, background push alerts and secure
+  authentication need a backend and confirmed provider permissions.
+- Do not place real trades based on this demo.
+
+NEXT DEVELOPMENT MILESTONE
+--------------------------
+After the website is published, the next milestone is to connect a secure
+backend to a market data source that the user is already entitled to access.
+We must verify the exact CME products/API entitlement and any broker's MT5
+symbol naming before writing a live connector. No credentials are needed
+in this chat; never share passwords or API keys here.
