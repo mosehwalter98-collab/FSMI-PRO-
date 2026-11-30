@@ -1,0 +1,19 @@
+{
+  "name": "FSMI PRO - Smart Money Analysis",
+  "short_name": "FSMI PRO",
+  "description": "Mobile-first forex market analysis dashboard",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
